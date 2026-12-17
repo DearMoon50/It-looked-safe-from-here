@@ -1,0 +1,288 @@
+diff --git a/src/mmwave/model/mmwave-enb-mac.cc b/src/mmwave/model/mmwave-enb-mac.cc
+index 5a1d548..2ec626a 100644
+--- a/src/mmwave/model/mmwave-enb-mac.cc
++++ b/src/mmwave/model/mmwave-enb-mac.cc
+@@ -946,7 +946,7 @@ MmWaveEnbMac::DoSchedConfigIndication(MmWaveMacSchedSapUser::SchedConfigIndParam
+                 m_rlcAttached.find(rnti);
+             if (rntiIt == m_rlcAttached.end())
+             {
+-                NS_FATAL_ERROR("Scheduled UE " << rntiIt->first << " not attached");
++                NS_FATAL_ERROR("Scheduled UE " << rnti << " not attached; symStart=" << +ttiAllocInfo.m_dci.m_symStart << " numSym=" << +ttiAllocInfo.m_dci.m_numSym << " tb=" << ttiAllocInfo.m_dci.m_tbSize << " ndi=" << +ttiAllocInfo.m_dci.m_ndi << " attached=" << m_rlcAttached.size());
+             }
+             else
+             {
+diff --git a/src/mmwave/model/mmwave-flex-tti-pf-mac-scheduler.cc b/src/mmwave/model/mmwave-flex-tti-pf-mac-scheduler.cc
+index 74eccce..d142a3a 100644
+--- a/src/mmwave/model/mmwave-flex-tti-pf-mac-scheduler.cc
++++ b/src/mmwave/model/mmwave-flex-tti-pf-mac-scheduler.cc
+@@ -18,6 +18,7 @@
+ #include <ns3/lte-common.h>
+ 
+ #include <algorithm>
++#include <iostream>
+ #include <cmath>
+ #include <stdlib.h> /* abs */
+ 
+@@ -29,6 +30,59 @@ NS_LOG_COMPONENT_DEFINE("MmWaveFlexTtiPfMacScheduler");
+ namespace mmwave
+ {
+ 
++
++// ---- slicing extension (research prototype) ----
++static std::map<uint16_t, int> g_rntiToSlice;
++static std::vector<double> g_sliceShare;
++static std::vector<double> g_sliceCredit;
++static bool g_sliceOn = false;
++
++void
++MmWaveFlexTtiPfMacScheduler::SetSlices(const std::map<uint16_t, int>& rntiToSlice,
++                                       const std::vector<double>& shares)
++{
++    g_rntiToSlice = rntiToSlice;
++    g_sliceShare = shares;
++    g_sliceCredit.assign(shares.size(), 0.0);
++    g_sliceOn = true;
++}
++
++void
++MmWaveFlexTtiPfMacScheduler::SetShares(const std::vector<double>& shares)
++{
++    g_sliceShare = shares;
++    g_sliceCredit.resize(shares.size(), 0.0);
++}
++
++void
++MmWaveFlexTtiPfMacScheduler::DisableSlicing()
++{
++    g_sliceOn = false;
++}
++
++static std::map<std::pair<uint16_t, uint8_t>, double> g_rlcQueue; // (rnti, lcid) -> latest reported DL queue bytes
++
++static int
++SliceOfRnti(uint16_t rnti)
++{
++    auto it = g_rntiToSlice.find(rnti);
++    return it == g_rntiToSlice.end() ? -1 : it->second;
++}
++
++double
++MmWaveFlexTtiPfMacScheduler::GetSliceQueueBytes(int slice)
++{
++    double q = 0;
++    for (auto& kv : g_rlcQueue)
++    {
++        if (kv.first.second >= 3 && SliceOfRnti(kv.first.first) == slice)
++        {
++            q += kv.second;
++        }
++    }
++    return q;
++}
++
+ NS_OBJECT_ENSURE_REGISTERED(MmWaveFlexTtiPfMacScheduler);
+ 
+ class MmWaveFlexTtiPfMacCschedSapProvider : public MmWaveMacCschedSapProvider
+@@ -315,6 +369,8 @@ MmWaveFlexTtiPfMacScheduler::DoSchedDlRlcBufferReq(
+     const struct MmWaveMacSchedSapProvider::SchedDlRlcBufferReqParameters& params)
+ {
+     NS_LOG_FUNCTION(this << params.m_rnti << (uint32_t)params.m_logicalChannelIdentity);
++    g_rlcQueue[{params.m_rnti, params.m_logicalChannelIdentity}] =
++        double(params.m_rlcTransmissionQueueSize) + double(params.m_rlcRetransmissionQueueSize);
+     std::map<uint16_t, struct UeSchedInfo>::iterator itUe = m_ueSchedInfoMap.find(params.m_rnti);
+     if (itUe == m_ueSchedInfoMap.end())
+     {
+@@ -1131,6 +1187,7 @@ MmWaveFlexTtiPfMacScheduler::DoSchedTriggerReq(
+     // ********************* END OF HARQ SECTION, START OF NEW DATA SCHEDULING *********************
+     // //
+ 
++    if (!getenv("PF_NOCLEAR")) m_ueStatHeap.clear(); // upstream never clears this list: it grew by every UE every slot (duplicates)
+     // compute achievable rates in current subframe
+     for (std::map<uint16_t, UeSchedInfo>::iterator ueIt = m_ueSchedInfoMap.begin();
+          ueIt != m_ueSchedInfoMap.end();
+@@ -1243,6 +1300,29 @@ MmWaveFlexTtiPfMacScheduler::DoSchedTriggerReq(
+     //<< std::endl;
+     //  }
+ 
++    if (g_sliceOn)
++    {
++        for (size_t k = 0; k < g_sliceCredit.size(); k++)
++        {
++            double inc = g_sliceShare[k] * symAvail;
++            g_sliceCredit[k] = std::min(g_sliceCredit[k] + inc, 2.0 * inc + 1.0);
++        }
++    }
++    if (g_sliceOn && getenv("SLICE_DEBUG"))
++    {
++        static int dbgCount = 0;
++        if ((dbgCount++ % 4000) == 0)
++        {
++            std::cerr << "SLICEDBG t=" << Simulator::Now().GetSeconds() << " symAvail=" << symAvail << " heap=" << m_ueStatHeap.size()
++                      << " shares=";
++            for (double v : g_sliceShare) std::cerr << v << ",";
++            std::cerr << " credit=";
++            for (double v : g_sliceCredit) std::cerr << v << ",";
++            std::cerr << " heapRntis=";
++            for (auto* u : m_ueStatHeap) std::cerr << u->m_rnti << "(sl" << SliceOfRnti(u->m_rnti) << ",dlbuf" << u->m_totBufDl << ") ";
++            std::cerr << std::endl;
++        }
++    }
+     // allocate each slot to UE with highest PF metric, then update PF metrics
+     while (symAvail > 0)
+     {
+@@ -1266,6 +1346,19 @@ MmWaveFlexTtiPfMacScheduler::DoSchedTriggerReq(
+         {
+             UeSchedInfo* ueInfo = *ueHeapIt;
+ 
++            if (g_sliceOn)
++            {
++                int sl = SliceOfRnti(ueInfo->m_rnti);
++                // A UE with no CQI report yet is scheduled at MCS 0, where a 1-2 symbol TB cannot carry one RLC PDU, so it would
++                // never receive a TB, never produce a CQI and stay starved: let it bootstrap outside the slice credit.
++                bool bootstrap = (m_wbCqiRxed.find(ueInfo->m_rnti) == m_wbCqiRxed.end());
++                if (sl >= 0 && g_sliceCredit[sl] < 1.0 && !bootstrap)
++                {
++                    ueHeapIt++;
++                    continue;
++                }
++            }
++
+             if (ueInfo->m_totBufDl == 0)
+             {
+                 ueInfo->m_dlAllocDone = true;
+@@ -1283,7 +1376,6 @@ MmWaveFlexTtiPfMacScheduler::DoSchedTriggerReq(
+                 if (ueInfo->m_ulTbSize >= ueInfo->m_totBufUl)
+                 {
+                     ueInfo->m_ulAllocDone = true;
+-                    ueInfo->m_lastAvgTputUl = ueInfo->m_avgTputUl;
+                 }
+                 ueInfo->m_allocUlLast = true;
+ 
+@@ -1296,6 +1388,14 @@ MmWaveFlexTtiPfMacScheduler::DoSchedTriggerReq(
+                     ((1.0 / m_timeWindow) *
+                      ((double)ueInfo->m_ulTbSize / (m_phyMacConfig->GetSlotPeriod().GetSeconds())));
+                 ueAlloc = true;
++                if (g_sliceOn)
++                {
++                    int sl2 = SliceOfRnti(ueInfo->m_rnti);
++                    if (sl2 >= 0 && m_wbCqiRxed.find(ueInfo->m_rnti) != m_wbCqiRxed.end())
++                    {
++                        g_sliceCredit[sl2] -= 1.0;
++                    }
++                }
+             }
+             else if (!ueInfo->m_dlAllocDone)
+             {
+@@ -1305,7 +1405,6 @@ MmWaveFlexTtiPfMacScheduler::DoSchedTriggerReq(
+                 if (ueInfo->m_dlTbSize >= ueInfo->m_totBufDl)
+                 {
+                     ueInfo->m_dlAllocDone = true;
+-                    ueInfo->m_lastAvgTputDl = ueInfo->m_avgTputDl;
+                 }
+                 ueInfo->m_allocUlLast = false;
+ 
+@@ -1318,6 +1417,14 @@ MmWaveFlexTtiPfMacScheduler::DoSchedTriggerReq(
+                     ((1.0 / m_timeWindow) *
+                      ((double)ueInfo->m_dlTbSize / (m_phyMacConfig->GetSlotPeriod().GetSeconds())));
+                 ueAlloc = true;
++                if (g_sliceOn)
++                {
++                    int sl2 = SliceOfRnti(ueInfo->m_rnti);
++                    if (sl2 >= 0 && m_wbCqiRxed.find(ueInfo->m_rnti) != m_wbCqiRxed.end())
++                    {
++                        g_sliceCredit[sl2] -= 1.0;
++                    }
++                }
+             }
+ 
+             ueHeapIt++;
+@@ -1328,6 +1435,21 @@ MmWaveFlexTtiPfMacScheduler::DoSchedTriggerReq(
+             break;
+         }
+     }
++    if (g_sliceOn && getenv("SLICE_DEBUG2") && Simulator::Now().GetSeconds() > 1.7)
++    {
++        static int c2 = 0;
++        if ((c2++ % 300) == 0)
++        {
++            std::cerr << "ALLOC t=" << Simulator::Now().GetSeconds() << " symLeft=" << symAvail << " credit=";
++            for (double v : g_sliceCredit) std::cerr << v << ",";
++            for (auto* u : m_ueStatHeap)
++            {
++                std::cerr << " | rnti" << u->m_rnti << " dlSym=" << u->m_dlSymbols << " dlTb=" << u->m_dlTbSize << " dlBuf=" << u->m_totBufDl
++                          << " dlMcs=" << (int)u->m_dlMcs << " ulSym=" << u->m_ulSymbols << " ulBuf=" << u->m_totBufUl;
++            }
++            std::cerr << std::endl;
++        }
++    }
+ 
+     // no further allocations
+     if (ueAllocMap.size() == 0)
+@@ -1627,6 +1749,19 @@ MmWaveFlexTtiPfMacScheduler::DoSchedTriggerReq(
+     }
+ 
+     // reset the alloc info for the next scheduler call
++    // fix: upstream moved the PF average only when a UE emptied its buffer in a slot. A UE that stayed backlogged kept a
++    // stale average and could lose every symbol after the first, forever, to another UE of the same slice. Update the
++    // average of every UE every slot.
++    for (auto& kv : m_ueSchedInfoMap)
++    {
++        UeSchedInfo& u = kv.second;
++        double slot = m_phyMacConfig->GetSlotPeriod().GetSeconds();
++        double dl = u.m_dlSymbols > 0 ? u.m_dlTbSize / slot : 0.0;
++        double ul = u.m_ulSymbols > 0 ? u.m_ulTbSize / slot : 0.0;
++        u.m_lastAvgTputDl += (dl - u.m_lastAvgTputDl) / m_timeWindow;
++        u.m_lastAvgTputUl += (ul - u.m_lastAvgTputUl) / m_timeWindow;
++    }
++
+     for (itUeAllocMap = ueAllocMap.begin(); itUeAllocMap != ueAllocMap.end(); itUeAllocMap++)
+     {
+         itUeAllocMap->second->m_dlSymbols = 0;
+@@ -1997,6 +2132,17 @@ MmWaveFlexTtiPfMacScheduler::DoCschedUeReleaseReq(
+     NS_LOG_FUNCTION(this << " Release RNTI " << params.m_rnti);
+ 
+     // m_dlHarqCurrentProcessId.erase (params.m_rnti);
++    // fix: upstream never removes a released UE from the scheduler, so it keeps getting grants and
++    // MmWaveEnbMac aborts with "Scheduled UE not attached" (seen with several UEs per slice)
++    m_ueStatHeap.clear(); // holds pointers into m_ueSchedInfoMap; rebuilt every slot
++    m_ueSchedInfoMap.erase(params.m_rnti);
++    m_wbCqiRxed.erase(params.m_rnti);
++    m_ueUlCqi.erase(params.m_rnti);
++    for (auto q = g_rlcQueue.begin(); q != g_rlcQueue.end();)
++    {
++        q = (q->first.first == params.m_rnti) ? g_rlcQueue.erase(q) : std::next(q);
++    }
++
+     m_dlHarqProcessesStatus.erase(params.m_rnti);
+     m_dlHarqProcessesTimer.erase(params.m_rnti);
+     m_dlHarqProcessesDciInfoMap.erase(params.m_rnti);
+diff --git a/src/mmwave/model/mmwave-flex-tti-pf-mac-scheduler.h b/src/mmwave/model/mmwave-flex-tti-pf-mac-scheduler.h
+index 0819f98..33f226e 100644
+--- a/src/mmwave/model/mmwave-flex-tti-pf-mac-scheduler.h
++++ b/src/mmwave/model/mmwave-flex-tti-pf-mac-scheduler.h
+@@ -15,6 +15,7 @@
+ #include "string"
+ 
+ #include <functional>
++#include <map>
+ #include <queue>
+ #include <set>
+ #include <vector>
+@@ -63,6 +64,17 @@ class MmWaveFlexTtiPfMacScheduler : public MmWaveMacScheduler
+     void UpdateDlRlcBufferInfo(uint16_t rnti, uint8_t lcid, uint16_t size);
+     void UpdateUlRlcBufferInfo(uint16_t rnti, uint16_t size);
+ 
++    // --- slicing extension (research prototype) -------------------------------------------
++    // Hard per-slice symbol reservation: each slot, slice s earns shares[s] * (symbols in slot)
++    // credits; a UE is scheduled only if its slice holds >= 1 credit; each symbol costs 1 credit.
++    // Unused credit is capped (no banking beyond ~2 slots), so a slice never exceeds its share
++    // on average and idle capacity is NOT lent to other slices (strict reservation).
++    static void SetSlices(const std::map<uint16_t, int>& rntiToSlice,
++                          const std::vector<double>& shares);
++    static void SetShares(const std::vector<double>& shares); // change allocation at run time
++    static void DisableSlicing();
++    static double GetSliceQueueBytes(int slice); // DL RLC tx+retx queue bytes reported for a slice (data LCIDs >= 3)
++
+     friend class MmWaveFlexTtiPfMacSchedSapProvider;
+     friend class MmWaveFlexTtiPfMacCschedSapProvider;
+ 

@@ -1,0 +1,316 @@
+{
+ "ns3": {
+  "rate100_eta0.15": {
+   "n": 66,
+   "infeasible": 0.0,
+   "immune": 1.0,
+   "lever": 0.0,
+   "lever_bstar_le_10pct_sla": 0.0,
+   "lever_bstar_le_20pct_sla": 0.0
+  },
+  "rate100_eta0.3": {
+   "n": 66,
+   "infeasible": 0.0,
+   "immune": 1.0,
+   "lever": 0.0,
+   "lever_bstar_le_10pct_sla": 0.0,
+   "lever_bstar_le_20pct_sla": 0.0
+  },
+  "rate100_eta0.5": {
+   "n": 66,
+   "infeasible": 0.0,
+   "immune": 1.0,
+   "lever": 0.0,
+   "lever_bstar_le_10pct_sla": 0.0,
+   "lever_bstar_le_20pct_sla": 0.0
+  },
+  "rate100_eta0.7": {
+   "n": 66,
+   "infeasible": 0.0,
+   "immune": 1.0,
+   "lever": 0.0,
+   "lever_bstar_le_10pct_sla": 0.0,
+   "lever_bstar_le_20pct_sla": 0.0
+  },
+  "rate110_eta0.15": {
+   "n": 66,
+   "infeasible": 0.0,
+   "immune": 0.07575757575757576,
+   "lever": 0.9242424242424242,
+   "lever_bstar_le_10pct_sla": 0.21212121212121213,
+   "lever_bstar_le_20pct_sla": 0.9242424242424242
+  },
+  "rate110_eta0.3": {
+   "n": 66,
+   "infeasible": 0.0,
+   "immune": 0.4696969696969697,
+   "lever": 0.5303030303030303,
+   "lever_bstar_le_10pct_sla": 0.0,
+   "lever_bstar_le_20pct_sla": 0.13636363636363635
+  },
+  "rate110_eta0.5": {
+   "n": 66,
+   "infeasible": 0.0,
+   "immune": 0.8181818181818182,
+   "lever": 0.18181818181818182,
+   "lever_bstar_le_10pct_sla": 0.0,
+   "lever_bstar_le_20pct_sla": 0.0
+  },
+  "rate110_eta0.7": {
+   "n": 66,
+   "infeasible": 0.0,
+   "immune": 0.9393939393939394,
+   "lever": 0.06060606060606061,
+   "lever_bstar_le_10pct_sla": 0.0,
+   "lever_bstar_le_20pct_sla": 0.0
+  }
+ },
+ "mm1": {
+  "u0.5_eta0.15": {
+   "n": 25,
+   "infeasible": 0.76,
+   "immune": 0.0,
+   "lever": 0.24,
+   "lever_bstar_le_10pct_sla": 0.16,
+   "lever_bstar_le_20pct_sla": 0.24,
+   "utilisation": 0.1929499072356215
+  },
+  "u0.5_eta0.3": {
+   "n": 25,
+   "infeasible": 0.76,
+   "immune": 0.04,
+   "lever": 0.2,
+   "lever_bstar_le_10pct_sla": 0.04,
+   "lever_bstar_le_20pct_sla": 0.12,
+   "utilisation": 0.1929499072356215
+  },
+  "u0.5_eta0.5": {
+   "n": 25,
+   "infeasible": 0.76,
+   "immune": 0.08,
+   "lever": 0.16,
+   "lever_bstar_le_10pct_sla": 0.04,
+   "lever_bstar_le_20pct_sla": 0.04,
+   "utilisation": 0.1929499072356215
+  },
+  "u0.5_eta0.7": {
+   "n": 25,
+   "infeasible": 0.76,
+   "immune": 0.2,
+   "lever": 0.04,
+   "lever_bstar_le_10pct_sla": 0.0,
+   "lever_bstar_le_20pct_sla": 0.04,
+   "utilisation": 0.1929499072356215
+  },
+  "u1.0_eta0.15": {
+   "n": 25,
+   "infeasible": 0.88,
+   "immune": 0.0,
+   "lever": 0.12,
+   "lever_bstar_le_10pct_sla": 0.08,
+   "lever_bstar_le_20pct_sla": 0.12,
+   "utilisation": 0.385899814471243
+  },
+  "u1.0_eta0.3": {
+   "n": 25,
+   "infeasible": 0.88,
+   "immune": 0.0,
+   "lever": 0.12,
+   "lever_bstar_le_10pct_sla": 0.04,
+   "lever_bstar_le_20pct_sla": 0.08,
+   "utilisation": 0.385899814471243
+  },
+  "u1.0_eta0.5": {
+   "n": 25,
+   "infeasible": 0.88,
+   "immune": 0.04,
+   "lever": 0.08,
+   "lever_bstar_le_10pct_sla": 0.0,
+   "lever_bstar_le_20pct_sla": 0.0,
+   "utilisation": 0.385899814471243
+  },
+  "u1.0_eta0.7": {
+   "n": 25,
+   "infeasible": 0.88,
+   "immune": 0.08,
+   "lever": 0.04,
+   "lever_bstar_le_10pct_sla": 0.0,
+   "lever_bstar_le_20pct_sla": 0.0,
+   "utilisation": 0.385899814471243
+  },
+  "u1.5_eta0.15": {
+   "n": 25,
+   "infeasible": 0.96,
+   "immune": 0.0,
+   "lever": 0.04,
+   "lever_bstar_le_10pct_sla": 0.04,
+   "lever_bstar_le_20pct_sla": 0.04,
+   "utilisation": 0.5788497217068646
+  },
+  "u1.5_eta0.3": {
+   "n": 25,
+   "infeasible": 0.96,
+   "immune": 0.0,
+   "lever": 0.04,
+   "lever_bstar_le_10pct_sla": 0.0,
+   "lever_bstar_le_20pct_sla": 0.04,
+   "utilisation": 0.5788497217068646
+  },
+  "u1.5_eta0.5": {
+   "n": 25,
+   "infeasible": 0.96,
+   "immune": 0.0,
+   "lever": 0.04,
+   "lever_bstar_le_10pct_sla": 0.0,
+   "lever_bstar_le_20pct_sla": 0.0,
+   "utilisation": 0.5788497217068646
+  },
+  "u1.5_eta0.7": {
+   "n": 25,
+   "infeasible": 0.96,
+   "immune": 0.04,
+   "lever": 0.0,
+   "lever_bstar_le_10pct_sla": 0.0,
+   "lever_bstar_le_20pct_sla": 0.0,
+   "utilisation": 0.5788497217068646
+  },
+  "u2.0_eta0.15": {
+   "n": 25,
+   "infeasible": 1.0,
+   "immune": 0.0,
+   "lever": 0.0,
+   "lever_bstar_le_10pct_sla": 0.0,
+   "lever_bstar_le_20pct_sla": 0.0,
+   "utilisation": 0.771799628942486
+  },
+  "u2.0_eta0.3": {
+   "n": 25,
+   "infeasible": 1.0,
+   "immune": 0.0,
+   "lever": 0.0,
+   "lever_bstar_le_10pct_sla": 0.0,
+   "lever_bstar_le_20pct_sla": 0.0,
+   "utilisation": 0.771799628942486
+  },
+  "u2.0_eta0.5": {
+   "n": 25,
+   "infeasible": 1.0,
+   "immune": 0.0,
+   "lever": 0.0,
+   "lever_bstar_le_10pct_sla": 0.0,
+   "lever_bstar_le_20pct_sla": 0.0,
+   "utilisation": 0.771799628942486
+  },
+  "u2.0_eta0.7": {
+   "n": 25,
+   "infeasible": 1.0,
+   "immune": 0.0,
+   "lever": 0.0,
+   "lever_bstar_le_10pct_sla": 0.0,
+   "lever_bstar_le_20pct_sla": 0.0,
+   "utilisation": 0.771799628942486
+  },
+  "u2.5_eta0.15": {
+   "n": 25,
+   "infeasible": 1.0,
+   "immune": 0.0,
+   "lever": 0.0,
+   "lever_bstar_le_10pct_sla": 0.0,
+   "lever_bstar_le_20pct_sla": 0.0,
+   "utilisation": 0.9647495361781074
+  },
+  "u2.5_eta0.3": {
+   "n": 25,
+   "infeasible": 1.0,
+   "immune": 0.0,
+   "lever": 0.0,
+   "lever_bstar_le_10pct_sla": 0.0,
+   "lever_bstar_le_20pct_sla": 0.0,
+   "utilisation": 0.9647495361781074
+  },
+  "u2.5_eta0.5": {
+   "n": 25,
+   "infeasible": 1.0,
+   "immune": 0.0,
+   "lever": 0.0,
+   "lever_bstar_le_10pct_sla": 0.0,
+   "lever_bstar_le_20pct_sla": 0.0,
+   "utilisation": 0.9647495361781074
+  },
+  "u2.5_eta0.7": {
+   "n": 25,
+   "infeasible": 1.0,
+   "immune": 0.0,
+   "lever": 0.0,
+   "lever_bstar_le_10pct_sla": 0.0,
+   "lever_bstar_le_20pct_sla": 0.0,
+   "utilisation": 0.9647495361781074
+  }
+ },
+ "sensitivity": [
+  {
+   "scaleA": 1,
+   "scaleB": 1,
+   "class": "lever",
+   "bstar": 3.3198346689272182
+  },
+  {
+   "scaleA": 0.9,
+   "scaleB": 1,
+   "class": "lever",
+   "bstar": 3.3379282050495305
+  },
+  {
+   "scaleA": 1.1,
+   "scaleB": 1,
+   "class": "lever",
+   "bstar": 3.3033108727157945
+  },
+  {
+   "scaleA": 1,
+   "scaleB": 0.8,
+   "class": "immune",
+   "bstar": null
+  },
+  {
+   "scaleA": 1,
+   "scaleB": 0.84,
+   "class": "immune",
+   "bstar": null
+  },
+  {
+   "scaleA": 1,
+   "scaleB": 0.9,
+   "class": "lever",
+   "bstar": 3.5021369163202105
+  },
+  {
+   "scaleA": 1,
+   "scaleB": 1.1,
+   "class": "lever",
+   "bstar": 3.137532421534226
+  },
+  {
+   "scaleA": 1,
+   "scaleB": 1.2,
+   "class": "lever",
+   "bstar": 2.9552301741412332
+  },
+  {
+   "grid_scaleB": 0.8,
+   "class_flips": 0.0625
+  },
+  {
+   "grid_scaleB": 0.9,
+   "class_flips": 0.03787878787878788
+  },
+  {
+   "grid_scaleB": 1.1,
+   "class_flips": 0.022727272727272728
+  },
+  {
+   "grid_scaleB": 1.2,
+   "class_flips": 0.043560606060606064
+  }
+ ]
+}

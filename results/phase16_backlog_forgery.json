@@ -1,0 +1,118 @@
+{
+  "fixed": [
+    {
+      "forge": false,
+      "b": 2,
+      "align_detect": 1.0,
+      "lstm_detect": 0.05,
+      "viol": 0.0035000000000000005
+    },
+    {
+      "forge": false,
+      "b": 4,
+      "align_detect": 1.0,
+      "lstm_detect": 0.55,
+      "viol": 0.052000000000000005
+    },
+    {
+      "forge": false,
+      "b": 6,
+      "align_detect": 1.0,
+      "lstm_detect": 1.0,
+      "viol": 0.5005
+    },
+    {
+      "forge": false,
+      "b": 8,
+      "align_detect": 1.0,
+      "lstm_detect": 1.0,
+      "viol": 0.9695
+    },
+    {
+      "forge": true,
+      "b": 2,
+      "align_detect": 1.0,
+      "lstm_detect": 1.0,
+      "viol": 0.0035000000000000005
+    },
+    {
+      "forge": true,
+      "b": 4,
+      "align_detect": 1.0,
+      "lstm_detect": 0.55,
+      "viol": 0.052000000000000005
+    },
+    {
+      "forge": true,
+      "b": 6,
+      "align_detect": 1.0,
+      "lstm_detect": 1.0,
+      "viol": 0.5005
+    },
+    {
+      "forge": true,
+      "b": 8,
+      "align_detect": 1.0,
+      "lstm_detect": 1.0,
+      "viol": 0.9695
+    }
+  ],
+  "reactive": [
+    {
+      "forge": false,
+      "b": 2,
+      "align_detect": 1.0,
+      "lstm_detect": 0.05,
+      "viol": 0.0
+    },
+    {
+      "forge": false,
+      "b": 4,
+      "align_detect": 1.0,
+      "lstm_detect": 0.7,
+      "viol": 0.0495
+    },
+    {
+      "forge": false,
+      "b": 6,
+      "align_detect": 1.0,
+      "lstm_detect": 1.0,
+      "viol": 0.491
+    },
+    {
+      "forge": false,
+      "b": 8,
+      "align_detect": 1.0,
+      "lstm_detect": 1.0,
+      "viol": 0.9685000000000002
+    },
+    {
+      "forge": true,
+      "b": 2,
+      "align_detect": 1.0,
+      "lstm_detect": 1.0,
+      "viol": 0.0
+    },
+    {
+      "forge": true,
+      "b": 4,
+      "align_detect": 1.0,
+      "lstm_detect": 0.95,
+      "viol": 0.0495
+    },
+    {
+      "forge": true,
+      "b": 6,
+      "align_detect": 1.0,
+      "lstm_detect": 1.0,
+      "viol": 0.491
+    },
+    {
+      "forge": true,
+      "b": 8,
+      "align_detect": 1.0,
+      "lstm_detect": 1.0,
+      "viol": 0.9685000000000002
+    }
+  ]
+}

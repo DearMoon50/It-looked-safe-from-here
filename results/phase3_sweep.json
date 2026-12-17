@@ -1,0 +1,4646 @@
+[
+  {
+    "regime": "steady_state",
+    "factor": 1.0,
+    "pgd": {
+      "attack_success_rate": 0.0,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    },
+    "random": {
+      "attack_success_rate": 0.0,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    }
+  },
+  {
+    "regime": "steady_state",
+    "factor": 2.0,
+    "pgd": {
+      "attack_success_rate": 0.0,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    },
+    "random": {
+      "attack_success_rate": 0.0,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    }
+  },
+  {
+    "regime": "steady_state",
+    "factor": 3.0,
+    "pgd": {
+      "attack_success_rate": 0.0,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    },
+    "random": {
+      "attack_success_rate": 0.0,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    }
+  },
+  {
+    "regime": "steady_state",
+    "factor": 4.0,
+    "pgd": {
+      "attack_success_rate": 0.0,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    },
+    "random": {
+      "attack_success_rate": 0.0,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    }
+  },
+  {
+    "regime": "steady_state",
+    "factor": 5.0,
+    "pgd": {
+      "attack_success_rate": 0.0,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    },
+    "random": {
+      "attack_success_rate": 0.06666666666666667,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    }
+  },
+  {
+    "regime": "steady_state",
+    "factor": 7.0,
+    "pgd": {
+      "attack_success_rate": 0.0,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    },
+    "random": {
+      "attack_success_rate": 0.2,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    }
+  },
+  {
+    "regime": "steady_state",
+    "factor": 10.0,
+    "pgd": {
+      "attack_success_rate": 0.0,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    },
+    "random": {
+      "attack_success_rate": 0.4,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    }
+  },
+  {
+    "regime": "steady_state",
+    "factor": 15.0,
+    "pgd": {
+      "attack_success_rate": 0.0,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    },
+    "random": {
+      "attack_success_rate": 0.5,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    }
+  },
+  {
+    "regime": "steady_state",
+    "factor": 20.0,
+    "pgd": {
+      "attack_success_rate": 0.0,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    },
+    "random": {
+      "attack_success_rate": 0.5333333333333333,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    }
+  },
+  {
+    "regime": "transient",
+    "factor": 1.0,
+    "pgd": {
+      "attack_success_rate": 0.0,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    },
+    "random": {
+      "attack_success_rate": 0.0,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    }
+  },
+  {
+    "regime": "transient",
+    "factor": 2.0,
+    "pgd": {
+      "attack_success_rate": 0.0,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    },
+    "random": {
+      "attack_success_rate": 0.0,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    }
+  },
+  {
+    "regime": "transient",
+    "factor": 3.0,
+    "pgd": {
+      "attack_success_rate": 0.0,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    },
+    "random": {
+      "attack_success_rate": 0.0,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    }
+  },
+  {
+    "regime": "transient",
+    "factor": 4.0,
+    "pgd": {
+      "attack_success_rate": 0.0,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    },
+    "random": {
+      "attack_success_rate": 0.0,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    }
+  },
+  {
+    "regime": "transient",
+    "factor": 5.0,
+    "pgd": {
+      "attack_success_rate": 0.0,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    },
+    "random": {
+      "attack_success_rate": 0.03333333333333333,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    }
+  },
+  {
+    "regime": "transient",
+    "factor": 7.0,
+    "pgd": {
+      "attack_success_rate": 0.0,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    },
+    "random": {
+      "attack_success_rate": 0.2,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    }
+  },
+  {
+    "regime": "transient",
+    "factor": 10.0,
+    "pgd": {
+      "attack_success_rate": 0.0,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    },
+    "random": {
+      "attack_success_rate": 0.36666666666666664,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    }
+  },
+  {
+    "regime": "transient",
+    "factor": 15.0,
+    "pgd": {
+      "attack_success_rate": 0.0,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    },
+    "random": {
+      "attack_success_rate": 0.5,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    }
+  },
+  {
+    "regime": "transient",
+    "factor": 20.0,
+    "pgd": {
+      "attack_success_rate": 0.0,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    },
+    "random": {
+      "attack_success_rate": 0.5666666666666667,
+      "detector_evasion_rate": 0.0,
+      "full_attack_success_rate": 0.0,
+      "per_trial": [
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": true,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        },
+        {
+          "unsafe": false,
+          "evaded": false
+        }
+      ]
+    }
+  }
+]

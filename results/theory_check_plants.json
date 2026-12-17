@@ -1,0 +1,38 @@
+[
+  {
+    "plant": "inverse",
+    "slice": 0,
+    "b_star_pred": 3.586177833965447,
+    "b_onset_sim": 3.75
+  },
+  {
+    "plant": "inverse",
+    "slice": 1,
+    "b_star_pred": 6.878805841461448,
+    "b_onset_sim": 7.0
+  },
+  {
+    "plant": "mm1",
+    "slice": 0,
+    "b_star_pred": 2.530120481927714,
+    "b_onset_sim": 2.75
+  },
+  {
+    "plant": "mm1",
+    "slice": 1,
+    "b_star_pred": 4.938007695596413,
+    "b_onset_sim": 5.0
+  },
+  {
+    "plant": "prop",
+    "slice": 0,
+    "b_star_pred": 1.9376787694142417,
+    "b_onset_sim": 2.0
+  },
+  {
+    "plant": "prop",
+    "slice": 1,
+    "b_star_pred": 4.115207798803536,
+    "b_onset_sim": 4.25
+  }
+]

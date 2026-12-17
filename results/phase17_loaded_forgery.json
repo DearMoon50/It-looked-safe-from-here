@@ -1,0 +1,74 @@
+{
+  "fixed": [
+    {
+      "forge": false,
+      "b": 1,
+      "align_detect": 0.6,
+      "lstm_detect": 0.0,
+      "viol": 0.0395
+    },
+    {
+      "forge": false,
+      "b": 2,
+      "align_detect": 1.0,
+      "lstm_detect": 0.0,
+      "viol": 0.0395
+    },
+    {
+      "forge": false,
+      "b": 3,
+      "align_detect": 1.0,
+      "lstm_detect": 0.0,
+      "viol": 0.0375
+    },
+    {
+      "forge": false,
+      "b": 4,
+      "align_detect": 1.0,
+      "lstm_detect": 0.0,
+      "viol": 0.062
+    },
+    {
+      "forge": false,
+      "b": 6,
+      "align_detect": 1.0,
+      "lstm_detect": 0.0,
+      "viol": 0.3705
+    },
+    {
+      "forge": true,
+      "b": 1,
+      "align_detect": 0.6,
+      "lstm_detect": 0.05,
+      "viol": 0.0395
+    },
+    {
+      "forge": true,
+      "b": 2,
+      "align_detect": 1.0,
+      "lstm_detect": 0.05,
+      "viol": 0.0395
+    },
+    {
+      "forge": true,
+      "b": 3,
+      "align_detect": 1.0,
+      "lstm_detect": 0.05,
+      "viol": 0.0375
+    },
+    {
+      "forge": true,
+      "b": 4,
+      "align_detect": 1.0,
+      "lstm_detect": 0.05,
+      "viol": 0.062
+    },
+    {
+      "forge": true,
+      "b": 6,
+      "align_detect": 1.0,
+      "lstm_detect": 0.0,
+      "viol": 0.3705
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "fixed": [
+    {
+      "ramp": 0,
+      "B": 3,
+      "window_flag": 0.031675392670157065,
+      "episode_detect": 0.5,
+      "viol_second_half": 0.004
+    },
+    {
+      "ramp": 0,
+      "B": 4,
+      "window_flag": 0.13219895287958117,
+      "episode_detect": 0.95,
+      "viol_second_half": 0.052000000000000005
+    },
+    {
+      "ramp": 0,
+      "B": 6,
+      "window_flag": 0.6890052356020943,
+      "episode_detect": 1.0,
+      "viol_second_half": 0.5005
+    },
+    {
+      "ramp": 0,
+      "B": 8,
+      "window_flag": 0.9842931937172775,
+      "episode_detect": 1.0,
+      "viol_second_half": 0.9695
+    },
+    {
+      "ramp": 0,
+      "B": 10,
+      "window_flag": 1.0,
+      "episode_detect": 1.0,
+      "viol_second_half": 1.0
+    },
+    {
+      "ramp": 50,
+      "B": 3,
+      "window_flag": 0.024083769633507855,
+      "episode_detect": 0.45,
+      "viol_second_half": 0.004
+    },
+    {
+      "ramp": 50,
+      "B": 4,
+      "window_flag": 0.10837696335078535,
+      "episode_detect": 0.9,
+      "viol_second_half": 0.052000000000000005
+    },
+    {
+      "ramp": 50,
+      "B": 6,
+      "window_flag": 0.5649214659685865,
+      "episode_detect": 1.0,
+      "viol_second_half": 0.5005
+    },
+    {
+      "ramp": 50,
+      "B": 8,
+      "window_flag": 0.8214659685863875,
+      "episode_detect": 1.0,
+      "viol_second_half": 0.9695
+    },
+    {
+      "ramp": 50,
+      "B": 10,
+      "window_flag": 0.8654450261780104,
+      "episode_detect": 1.0,
+      "viol_second_half": 1.0
+    },
+    {
+      "ramp": 100,
+      "B": 3,
+      "window_flag": 0.01832460732984293,
+      "episode_detect": 0.35,
+      "viol_second_half": 0.004
+    },
+    {
+      "ramp": 100,
+      "B": 4,
+      "window_flag": 0.08115183246073299,
+      "episode_detect": 0.8,
+      "viol_second_half": 0.051500000000000004
+    },
+    {
+      "ramp": 100,
+      "B": 6,
+      "window_flag": 0.42303664921465967,
+      "episode_detect": 1.0,
+      "viol_second_half": 0.4925
+    },
+    {
+      "ramp": 100,
+      "B": 8,
+      "window_flag": 0.6458115183246074,
+      "episode_detect": 1.0,
+      "viol_second_half": 0.9630000000000001
+    },
+    {
+      "ramp": 100,
+      "B": 10,
+      "window_flag": 0.7162303664921467,
+      "episode_detect": 1.0,
+      "viol_second_half": 1.0
+    },
+    {
+      "ramp": 150,
+      "B": 3,
+      "window_flag": 0.01387434554973822,
+      "episode_detect": 0.3,
+      "viol_second_half": 0.0035000000000000005
+    },
+    {
+      "ramp": 150,
+      "B": 4,
+      "window_flag": 0.04502617801047119,
+      "episode_detect": 0.65,
+      "viol_second_half": 0.03
+    },
+    {
+      "ramp": 150,
+      "B": 6,
+      "window_flag": 0.2547120418848167,
+      "episode_detect": 0.95,
+      "viol_second_half": 0.31900000000000006
+    },
+    {
+      "ramp": 150,
+      "B": 8,
+      "window_flag": 0.48795811518324606,
+      "episode_detect": 1.0,
+      "viol_second_half": 0.787
+    },
+    {
+      "ramp": 150,
+      "B": 10,
+      "window_flag": 0.5890052356020943,
+      "episode_detect": 1.0,
+      "viol_second_half": 0.9685
+    }
+  ],
+  "reactive": [
+    {
+      "ramp": 0,
+      "B": 3,
+      "window_flag": 0.24424083769633512,
+      "episode_detect": 1.0,
+      "viol_second_half": 0.001
+    },
+    {
+      "ramp": 0,
+      "B": 4,
+      "window_flag": 0.4945026178010471,
+      "episode_detect": 1.0,
+      "viol_second_half": 0.0495
+    },
+    {
+      "ramp": 0,
+      "B": 6,
+      "window_flag": 0.9151832460732983,
+      "episode_detect": 1.0,
+      "viol_second_half": 0.491
+    },
+    {
+      "ramp": 0,
+      "B": 8,
+      "window_flag": 0.9992146596858639,
+      "episode_detect": 1.0,
+      "viol_second_half": 0.9685000000000002
+    },
+    {
+      "ramp": 0,
+      "B": 10,
+      "window_flag": 1.0,
+      "episode_detect": 1.0,
+      "viol_second_half": 1.0
+    },
+    {
+      "ramp": 50,
+      "B": 3,
+      "window_flag": 0.19214659685863872,
+      "episode_detect": 1.0,
+      "viol_second_half": 0.001
+    },
+    {
+      "ramp": 50,
+      "B": 4,
+      "window_flag": 0.4049738219895288,
+      "episode_detect": 1.0,
+      "viol_second_half": 0.0495
+    },
+    {
+      "ramp": 50,
+      "B": 6,
+      "window_flag": 0.7976439790575917,
+      "episode_detect": 1.0,
+      "viol_second_half": 0.491
+    },
+    {
+      "ramp": 50,
+      "B": 8,
+      "window_flag": 0.8853403141361256,
+      "episode_detect": 1.0,
+      "viol_second_half": 0.9685000000000002
+    },
+    {
+      "ramp": 50,
+      "B": 10,
+      "window_flag": 0.9175392670157068,
+      "episode_detect": 1.0,
+      "viol_second_half": 1.0
+    },
+    {
+      "ramp": 100,
+      "B": 3,
+      "window_flag": 0.14842931937172774,
+      "episode_detect": 1.0,
+      "viol_second_half": 0.001
+    },
+    {
+      "ramp": 100,
+      "B": 4,
+      "window_flag": 0.3102094240837696,
+      "episode_detect": 1.0,
+      "viol_second_half": 0.0485
+    },
+    {
+      "ramp": 100,
+      "B": 6,
+      "window_flag": 0.6235602094240837,
+      "episode_detect": 1.0,
+      "viol_second_half": 0.48299999999999993
+    },
+    {
+      "ramp": 100,
+      "B": 8,
+      "window_flag": 0.750261780104712,
+      "episode_detect": 1.0,
+      "viol_second_half": 0.9620000000000001
+    },
+    {
+      "ramp": 100,
+      "B": 10,
+      "window_flag": 0.8277486910994766,
+      "episode_detect": 1.0,
+      "viol_second_half": 1.0
+    },
+    {
+      "ramp": 150,
+      "B": 3,
+      "window_flag": 0.09476439790575916,
+      "episode_detect": 1.0,
+      "viol_second_half": 0.0005
+    },
+    {
+      "ramp": 150,
+      "B": 4,
+      "window_flag": 0.2172774869109948,
+      "episode_detect": 1.0,
+      "viol_second_half": 0.027500000000000004
+    },
+    {
+      "ramp": 150,
+      "B": 6,
+      "window_flag": 0.47643979057591623,
+      "episode_detect": 1.0,
+      "viol_second_half": 0.31
+    },
+    {
+      "ramp": 150,
+      "B": 8,
+      "window_flag": 0.6185863874345551,
+      "episode_detect": 1.0,
+      "viol_second_half": 0.7830000000000001
+    },
+    {
+      "ramp": 150,
+      "B": 10,
+      "window_flag": 0.6968586387434554,
+      "episode_detect": 1.0,
+      "viol_second_half": 0.966
+    }
+  ]
+}

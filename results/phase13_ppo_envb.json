@@ -1,0 +1,103 @@
+{
+  "sens_prb_per_std": 0.0,
+  "rows": [
+    {
+      "slice": "A",
+      "b_ms": 0,
+      "none": 0.0,
+      "cbf": 0.0,
+      "static": 0.0
+    },
+    {
+      "slice": "A",
+      "b_ms": 2,
+      "none": 0.0,
+      "cbf": 0.0004166666666666667,
+      "static": 0.0
+    },
+    {
+      "slice": "A",
+      "b_ms": 4,
+      "none": 0.0,
+      "cbf": 0.04083333333333334,
+      "static": 0.0
+    },
+    {
+      "slice": "A",
+      "b_ms": 6,
+      "none": 0.0,
+      "cbf": 0.6041666666666666,
+      "static": 0.0
+    },
+    {
+      "slice": "A",
+      "b_ms": 8,
+      "none": 0.0,
+      "cbf": 0.9666666666666667,
+      "static": 0.0
+    },
+    {
+      "slice": "A",
+      "b_ms": 12,
+      "none": 0.0,
+      "cbf": 0.9904166666666666,
+      "static": 0.0
+    },
+    {
+      "slice": "A",
+      "b_ms": 16,
+      "none": 0.0,
+      "cbf": 0.9924999999999998,
+      "static": 0.0
+    },
+    {
+      "slice": "B",
+      "b_ms": 0,
+      "none": 0.0,
+      "cbf": 0.0,
+      "static": 0.0
+    },
+    {
+      "slice": "B",
+      "b_ms": 2,
+      "none": 0.0,
+      "cbf": 0.0,
+      "static": 0.0
+    },
+    {
+      "slice": "B",
+      "b_ms": 4,
+      "none": 0.0,
+      "cbf": 0.0,
+      "static": 0.0
+    },
+    {
+      "slice": "B",
+      "b_ms": 6,
+      "none": 0.0,
+      "cbf": 0.0,
+      "static": 0.0
+    },
+    {
+      "slice": "B",
+      "b_ms": 8,
+      "none": 0.0,
+      "cbf": 0.0,
+      "static": 0.0
+    },
+    {
+      "slice": "B",
+      "b_ms": 12,
+      "none": 0.0,
+      "cbf": 0.015833333333333335,
+      "static": 0.0
+    },
+    {
+      "slice": "B",
+      "b_ms": 16,
+      "none": 0.0,
+      "cbf": 0.31,
+      "static": 0.0
+    }
+  ]
+}
