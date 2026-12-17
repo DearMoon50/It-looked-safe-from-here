@@ -33,21 +33,33 @@ The verifier runs inside the simulator. There is no RIC or E2 integration. The g
 
 `slice-bias.cc` includes a clamp of the latency target at the floor of the delay map. It was added after the line-of-sight runs, where it does not trigger (seven runs were repeated and match byte for byte).
 
-## Where the results come from
+## Reproduction manifest
 
-SLA violation is the share of 200 ms control intervals whose mean delay exceeds the SLA. Line-of-sight runs drop the first 4 s. NLOS runs are evaluated from 24 s.
+| Item | Value |
+|---|---|
+| Result data | commit `f938414e49852b68970ed97313781a10f10f6ae6` |
+| Upstream ns-3 mmWave | commit in `ns3/UPSTREAM_COMMIT.txt` |
+| Scheduler | `ns3/mmwave_slicing.patch`, one revision for every dataset in `ns3/results` |
+| Scenario | `ns3/slice-bias.cc`. `nlos_mu` uses the version with the latency floor clamp. The other datasets were produced before the clamp, which does not trigger in line-of-sight runs |
+| SLA metric | share of 200 ms control intervals whose mean delay exceeds the SLA |
+| Warmup | line of sight runs drop the first 4 s. NLOS runs are evaluated from 24 s |
+| Bootstrap for paired changes | 20000 resamples of the 30 per-seed differences, 95% percentile interval |
 
-| Result | Data in `ns3/results` | Seeds | Script |
+Results from earlier scheduler versions are historical and are not included.
+
+| Paper item | Data in `ns3/results` | Seeds | Script |
 |---|---|---|---|
-| Delay maps | `mu_curves` | 1-4 | `ns3/runs/summarize_mu_curves.py` |
-| Underreport table and figure | `mu_attack` | 1001-1030 | `ns3/runs/summarize_mu_attack.py` |
-| Overreport table | `mu_unsafe` | 1001-1030 | `ns3/runs/summarize_mu_attack.py ns3/results/mu_unsafe` |
-| Paired changes, attack region, gate error | `mu_attack`, `mu_unsafe`, `mu_rerun`, `mu_curves` | 1001-1030 | `eval/phase24_review_checks.py` |
-| SLA pairs, gate attacks, other defenses | `mu_rerun` | 1001-1030 | `ns3/runs/summarize_mu_rerun.py`, `summarize_gate_attacks.py` |
-| Traffic shaping | `mu_shaping` | 16 per setting | `ns3/runs/summarize_mu_shaping.py` |
-| NLOS cases | `nlos_mu`, `nlos_mu_maps` | deployments 1-8 | `ns3/runs/summarize_nlos_mu.py`, `summarize_nlos_mu_maps.py` |
+| Delay maps figure | `mu_curves` | 1-4 | `ns3/runs/summarize_mu_curves.py` |
+| Underreport table (IV) and figure | `mu_attack` | 1001-1030 | `ns3/runs/summarize_mu_attack.py` |
+| Overreport table (V) | `mu_unsafe` | 1001-1030 | `ns3/runs/summarize_mu_attack.py ns3/results/mu_unsafe` |
+| Paired changes, gate error | `mu_attack`, `mu_unsafe`, `mu_rerun` | 1001-1030 | `eval/phase24_review_checks.py` |
+| SLA pairs table (VI), gate attacks, other defenses | `mu_rerun` | 1001-1030 | `ns3/runs/summarize_mu_rerun.py`, `summarize_gate_attacks.py` |
+| Analytical grid table (VII) | `mu_curves` | 1-4 | `eval/phase24_review_checks.py` |
+| Traffic shaping table (VIII) | `mu_shaping` | 16 per setting | `ns3/runs/summarize_mu_shaping.py` |
+| Eight-case NLOS table (IX) | `nlos_mu`, `nlos_mu_maps` | deployments 1-8 | `ns3/runs/summarize_nlos_mu.py`, `summarize_nlos_mu_maps.py` |
+| Simulator defenses table (X) | `results/phase21_baselines*.json` | six | `eval/phase21_baselines.py` |
 
-Simulator results come from `eval/phase10*` to `phase23*`, with outputs under the same names in `results`.
+Figures are built by `figures/make_figs.py` and `figures/fig_system.py`. The other simulator results come from `eval/phase10*` to `phase23*`, with outputs under the same names in `results`.
 
 ## Trace replay
 
